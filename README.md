@@ -8,11 +8,15 @@ Most currently available templates either focus on two columns, or are multiple 
 
 ### Build using Docker
 
+The script starts Docker if it is not already running and stops it afterward
+only if the script started it. Starting or stopping Docker may prompt for your
+system password.
+
 ```sh
 bash build.sh
 ```
 
-Or manually:
+To build manually, make sure the Docker daemon is running first:
 
 ```sh
 docker build -t latex .
