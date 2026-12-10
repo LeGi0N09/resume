@@ -1,7 +1,7 @@
 % Priyansh Modi - Data Engineer Resume
 % One-column ATS-friendly format
 
-\documentclass[letterpaper,10pt]{article}
+\documentclass[letterpaper,11pt]{article}
 
 \usepackage[empty]{fullpage}
 \usepackage{titlesec}
@@ -47,7 +47,7 @@
   {}{0em}{}
   [\color{Accent}\titlerule\vspace{2pt}]
 
-\titlespacing*{\section}{0pt}{2pt}{0pt}
+\titlespacing*{\section}{0pt}{7pt}{3pt}
 
 % Resume commands
 \newcommand{\resumeItem}[1]{
@@ -55,20 +55,20 @@
 }
 
 \newcommand{\resumeSubheading}[4]{
-  \vspace{1pt}\item
+  \vspace{4pt}\item
   \begin{tabular*}{0.98\textwidth}[t]{l@{\extracolsep{\fill}}r}
     \textbf{#1} & #2 \\
     \textit{\small #3} & \textit{\small #4}
   \end{tabular*}
-  \vspace{-2pt}
+  \vspace{-1pt}
 }
 
 \newcommand{\resumeProjectHeading}[2]{
-  \vspace{1pt}\item
+  \vspace{4pt}\item
   \begin{tabular*}{0.98\textwidth}{l@{\extracolsep{\fill}}r}
     \textbf{#1} & \textit{\small #2}
   \end{tabular*}
-  \vspace{-6pt}
+  \vspace{-3pt}
 }
 
 \newcommand{\resumeSubHeadingListStart}{
@@ -86,9 +86,9 @@
 \newcommand{\resumeItemListStart}{
   \begin{itemize}[
     leftmargin=0.18in,
-    itemsep=0pt,
-    topsep=1pt,
-    parsep=0pt
+    itemsep=3pt,
+    topsep=3pt,
+    parsep=1pt
   ]
 }
 
@@ -103,7 +103,7 @@
     Data Engineer \;|\; Python \;|\; SQL \;|\; Snowflake \;|\; Data Engineering
   }\\[3pt]
   \small
-  Ahmedabad, Gujarat, India \;|\; 7043103661 \;|\;
+  Pune, Maharashtra, India \;|\; 7043103661 \;|\;
   \href{mailto:priyanshmodi9@gmail.com}{priyanshmodi9@gmail.com} \;|\;
   \href{https://www.linkedin.com/in/priyanshmodi09/}{LinkedIn} \;|\;
   \href{https://github.com/LeGi0N09}{GitHub}
@@ -114,7 +114,7 @@
 %----------SUMMARY----------
 \section{Summary}
 \small{
-Data Engineer with 2+ years of experience building Python and SQL-based data pipelines and automation solutions, backed by 4+ years of software development and database experience. Experienced in Snowflake, pandas, data governance, ETL/ELT, data validation, metadata management, and workflow automation, with exposure to Databricks, Spark/PySpark, AWS, Kafka, and GenAI/Agentic AI.
+Data Engineer with 2+ years of experience building Python and SQL-based pipelines and automation solutions for enterprise data governance. Reduced manual effort and improved workflow consistency across Snowflake environments processing 1.2M+ monthly scans, with earlier software development and database experience.
 }
 
 %----------TECHNICAL SKILLS----------
@@ -127,10 +127,9 @@ Data Engineer with 2+ years of experience building Python and SQL-based data pip
   parsep=0pt
 ]
 \small
-\item{\textbf{Core Data:} Python, SQL, Snowflake, pandas, PySpark, Spark, Databricks, PostgreSQL}\\[-1pt]
-\item{\textbf{Data Engineering:} ETL/ELT, Data Pipelines, Data Validation, Data Governance, Data Classification, Metadata Management, Data Quality, Dataset Ownership}\\[-1pt]
-\item{\textbf{Cloud / DevOps:} AWS, Docker, Git, GitHub}\\[-1pt]
-\item{\textbf{Integration / Automation:} Kafka, APScheduler}\\[-1pt]
+\item{\textbf{Proficient:} Python, SQL, Snowflake, pandas, PostgreSQL, ETL/ELT, Data Pipelines, Data Validation, Data Governance, Data Classification}\\[-1pt]
+\item{\textbf{Familiar:} FastAPI, PySpark, Spark, Databricks, Kafka, AWS, Docker, Jenkins, OpenShift, CI/CD}\\[-1pt]
+\item{\textbf{Tools / Automation:} Git, GitHub, Metadata Management, Data Quality}\\[-1pt]
 \end{itemize}
 
 %----------EXPERIENCE----------
@@ -140,14 +139,14 @@ Data Engineer with 2+ years of experience building Python and SQL-based data pip
 \resumeSubheading
   {Capgemini}
   {Pune, Maharashtra, India}
-  {Data Engineering / Data Classification \& Governance}
+  {Data Engineer}
   {Jul 2024 -- Present}
 
 \resumeItemListStart
-\resumeItem{Build Python automation and data pipelines supporting data classification workflows processing \textbf{1.2M+ scans per month} across production and development environments.}
+\resumeItem{Created and maintain \textbf{7+ Python/Snowflake data classification pipelines}, processing \textbf{1.2M+ scans per month} across production and development environments.}
 \resumeItem{Develop Snowflake solutions for schema validation, metadata management, dataset ownership, scanning, remediation, and escalation workflows supporting enterprise data governance.}
-\resumeItem{Automate recurring governance workflows using Python and APScheduler, saving approximately \textbf{3--4 hours of manual effort per workflow cycle} while improving process consistency.}
-\resumeItem{Support remediation and escalation workflows covering approximately \textbf{50K records per month} across enterprise environments and supporting \textbf{5 teams}.}
+\resumeItem{Automate recurring governance workflows using Python and APScheduler, reducing \textbf{3--4 hours of manual effort per workflow cycle} and improving process consistency.}
+\resumeItem{Maintain remediation and escalation workflows covering \textbf{~50K records per month} across enterprise environments and supporting \textbf{5 teams}.}
 \resumeItem{Support production deployments through Docker, Jenkins, and OpenShift following enterprise development and release workflows.}
 \resumeItemListEnd
 
@@ -158,54 +157,20 @@ Data Engineer with 2+ years of experience building Python and SQL-based data pip
   {Apr 2024 -- Jul 2024}
 
 \resumeItemListStart
-\resumeItem{Built and maintained \textbf{5 internal applications} using VB.NET and .NET Framework within a Scrum team.}
-\resumeItem{Developed and maintained \textbf{10+ SSRS reports} using Microsoft SQL Server, supporting business dashboards used by \textbf{50+ users}.}
-\resumeItem{Resolved approximately \textbf{20 application issues} and performed SQL data cleaning and transformation to improve application reliability and reporting accuracy.}
+\resumeItem{Contributed to \textbf{5 internal applications} using VB.NET and .NET Framework within a Scrum team.}
+\resumeItem{Maintained \textbf{10+ SSRS reports} using Microsoft SQL Server, supporting business dashboards used by \textbf{50+ users}.}
+\resumeItem{Contributed to resolving \textbf{~20 application issues} and performed SQL data cleaning and transformation to improve application reliability and reporting accuracy.}
 \resumeItemListEnd
 
 \resumeSubheading
   {Shri Om Infotech}
   {Ahmedabad, Gujarat, India}
-  {Jr. .NET Developer}
+  {.NET Developer Intern}
   {Jun 2022 -- Jun 2023}
 
 \resumeItemListStart
 \resumeItem{Developed and maintained \textbf{4 client-facing ASP.NET/C\# applications} backed by Microsoft SQL Server for \textbf{4 clients}.}
 \resumeItem{Resolved approximately \textbf{30 application defects} and optimized SQL queries; collaborated in Agile workflows using Git.}
-\resumeItemListEnd
-
-\resumeSubheading
-  {TatvaSoft}
-  {Remote}
-  {Software Development Intern}
-  {Jun 2022 -- Jul 2022}
-
-\resumeItemListStart
-\resumeItem{Contributed to Book-e-Sell using JavaScript, ASP.NET, C\#, and MySQL; implemented features using Git.}
-\resumeItemListEnd
-
-\resumeSubHeadingListEnd
-
-%----------PROJECTS----------
-\section{Selected Projects}
-\resumeSubHeadingListStart
-
-\resumeProjectHeading
-  {\textbf{Spotify Top Monthly Tracks ETL} \emph{\small| Python, Kafka, PostgreSQL, Spotify API}}
-  {}
-
-\resumeItemListStart
-\resumeItem{Built a Kafka-based ETL pipeline to ingest Spotify API data and generate monthly track rankings by user and genre.}
-\resumeItem{Consumed enriched track events into PostgreSQL for aggregation; scheduled jobs to maintain leaderboards of top tracks and artists.}
-\resumeItemListEnd
-
-\resumeProjectHeading
-  {\textbf{Sentixtract} \emph{\small| Python, TensorFlow, LSTM, TextBlob, Google Perspective API}}
-  {\href{https://github.com/LeGi0N09/Sentixtract}{\underline{GitHub}}}
-
-\resumeItemListStart
-\resumeItem{Built a sentiment analysis and data-mining dashboard for extracting tweets and classifying sentiment using an LSTM-based baseline model.}
-\resumeItem{Integrated multiple analysis workflows including COVID-focused sentiment analysis, Google Perspective API, and tweet extraction with sentiment scores.}
 \resumeItemListEnd
 
 \resumeSubHeadingListEnd
